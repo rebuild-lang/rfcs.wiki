@@ -1,0 +1,5 @@
+Welcome to the Rebuild RFCs wiki!
+
+Please use issues and pull requests.
+
+This wiki is aimed to collect knowledge from other projects.
