@@ -40,16 +40,21 @@ modern system development language
 
 https://dlang.org/
 
-language to replace C
+language to replace C & C++.
 
-- [x] import system
-- [x] RAII & scopes
+- [x] module and import system
+- [x] no precompiler or macros
+- [x] not mandatory garbage collector (allows faster prototyping)
+- [x] RAII and scope actions
 - [x] interface & class OOP
-- [x] explicit compile time execution
+- [x] rich compile time execution
+- [x] templates, constraints, traits, mixins, reflection
 - [x] module/import system
-- [ ] garbage collector (not mandatory but almost unusable without)
-- [ ] not many libraries
-
+- [ ] text based mixins (basically string based macros)
+- [ ] bad error messages (eg. no indication which constraint failed)
+- [ ] no easy initialization patterns for classes
+- [ ] does not feel polished (eg. templates constructors cannot be called, weak pointers are missing)
+- [ ] no ABI guarantees
 
 ## Go
 
